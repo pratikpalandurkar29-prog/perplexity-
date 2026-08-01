@@ -1,0 +1,18 @@
+{
+  "name": "projects",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@google/genai": "^2.15.0",
+    "@tavily/core": "^0.7.6",
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1"
+  }
+}
